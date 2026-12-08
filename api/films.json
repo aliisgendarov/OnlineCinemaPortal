@@ -1,0 +1,311 @@
+{
+  "Films": [
+    {
+      "id": "tt1375666",
+      "title": "Inception",
+      "year": 2010,
+      "genre": "Adventure, Sci-Fi, Thriller",
+      "rating": 8.8,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster."
+    },
+    {
+      "id": "tt0468569",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genre": "Crime, Thriller",
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness."
+    },
+    {
+      "id": "tt0816692",
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": "Adventure, Sci-Fi",
+      "rating": 8.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity."
+    },
+    {
+      "id": "tt1119646",
+      "title": "The Hangover",
+      "year": 2009,
+      "genre": "Comedy",
+      "rating": 7.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDI2MzBhNzgtOWYyOS00NDM2LWE0OGYtOGQ0M2FjMTI2NTllXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "Three buddies wake up from a bachelor party in Las Vegas with no memory of the previous night and the bachelor missing. They must make their way around the city in order to find their friend in time for his wedding."
+    },
+    {
+      "id": "tt0120338",
+      "title": "Titanic",
+      "year": 1997,
+      "genre": "Drama, Romance",
+      "rating": 8,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "description": "A young aristocrat falls in love with a poor artist aboard the luxurious, ill-fated RMS Titanic."
+    },
+    {
+      "id": "tt0172495",
+      "title": "Gladiator",
+      "year": 2000,
+      "genre": "Action, Adventure, Drama",
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery."
+    },
+    {
+      "id": "tt0068646",
+      "title": "The Godfather",
+      "year": 1972,
+      "genre": "Crime, Drama",
+      "rating": 9.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+      "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son."
+    },
+    {
+      "id": "tt0109830",
+      "title": "Forrest Gump",
+      "year": 1994,
+      "genre": "Drama, Romance",
+      "rating": 8.8,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+      "description": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart."
+    },
+    {
+      "id": "tt4154796",
+      "title": "Avengers: Endgame",
+      "year": 2019,
+      "genre": "Action, Adventure, Sci-Fi",
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe."
+    },
+    {
+      "id": "tt7286456",
+      "title": "Joker",
+      "year": 2019,
+      "genre": "Drama",
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "Arthur Fleck, a party clown and a failed stand-up comedian, leads an impoverished life with his ailing mother. However, when society shuns him and brands him as a freak, he decides to embrace the life of chaos in Gotham City."
+    },
+    {
+      "id": "QFcZmWqWEq4",
+      "title": "Game of Thrones",
+      "year": 2011,
+      "genre": "Drama, Fantasy",
+      "rating": 9.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "In the mythical continent of Westeros, several powerful families fight for control of the Seven Kingdoms. As conflict erupts in the kingdoms of men, an ancient enemy rises once again to threaten them all. Meanwhile, the last heirs of a recently usurped dynasty plot to take back their homeland from across the Narrow Sea."
+    },
+    {
+      "id": "XkBbiN_aP18",
+      "title": "The Matrix",
+      "year": 1999,
+      "genre": "Action, Sci-Fi",
+      "rating": 8.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "description": "Thomas A. Anderson is a man living two lives. By day he is an average computer programmer and by night a hacker known as Neo. Neo has always questioned his reality, but the truth is far beyond his imagination. Neo finds himself targeted by the police when he is contacted by Morpheus, a legendary computer hacker branded a terrorist by the government. As a rebel against the machines, Neo must confront the agents: super-powerful computer programs devoted to stopping Neo and the entire human rebellion."
+    },
+    {
+      "id": "uC_CjiZ4ugY",
+      "title": "Leaving FG",
+      "year": 2019,
+      "genre": "Short, Drama",
+      "rating": 0,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjcyOWNhY2MtM2ZiOS00NjE1LThkOTMtMDU5ODYyM2FjNWQ3XkEyXkFqcGc@._V1_SX300.jpg",
+      "description": ""
+    },
+    {
+      "id": "vggW75YEApc",
+      "title": "The Prestige",
+      "year": 2006,
+      "genre": "Drama, Mystery, Sci-Fi",
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BM2Y0YmM5MWYtZTYzNi00ZjU5LTlmOGYtZDQ4ODQyMjAzNjQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "description": "Robert Angier lives for the roar of the crowd while Alfred Borden lives for the secret. When a botched stunt leaves Angier widowed, his grief curdles into a toxic fixation on Borden's superior technique. The catalyst of loss drives Angier to hunt the mechanics of a rival's trick, leading him into a collision with experimental science and personal ruin. He pivots toward a ruthless vanity, choosing to hollow out his own identity to achieve a flawless stage presence. The cost of this pursuit is a total disintegration of his moral center, as he trades his humanity for the fleeting ecstasy of outshining his enemy."
+    },
+    {
+      "id": "74RUIxJWzBM",
+      "title": "Shutter Island",
+      "year": 2010,
+      "genre": "Mystery, Thriller",
+      "rating": 8.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2FjNWExYzEtY2YzOC00YjNlLTllMTQtNmIwM2Q1YzBhOWM1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "In 1954, up-and-coming U.S. marshal Teddy Daniels is assigned to investigate the disappearance of a patient from Boston's Shutter Island Ashecliffe Hospital. He's been pushing for an assignment on the island for personal reasons, but before long he thinks he's been brought there as part of a twisted plot by hospital doctors whose radical treatments range from unethical to illegal to downright sinister. Teddy's shrewd investigating skills soon provide a promising lead, but the hospital refuses him access to records he suspects would break the case wide open. As a hurricane cuts off communication with the mainland, more dangerous criminals \"escape\" in the confusion, and the puzzling, improbable clues multiply, Teddy begins to doubt everything - his memory, his partner, even his own sanity."
+    },
+    {
+      "id": "0FP9LlTi4Ug",
+      "title": "The Truman Show",
+      "year": 1998,
+      "genre": "Comedy, Drama",
+      "rating": 8.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "description": "Since birth, a big fat lie defines the well-organised but humdrum life of the kind-hearted insurance salesman and ambitious explorer, Truman Burbank. Utterly unaware of the thousands of cleverly hidden cameras watching his every move, for nearly three decades, Truman's entire existence pivots around the will and the wild imagination of the ruthlessly manipulative television producer, Christof--the all-powerful TV-God of an extreme 24/7 reality show: The Truman Show. As a result, Truman's picturesque neighbourhood with the manicured lawns and the uncannily perfect residents is nothing but an elaborate state-of-the-art set, and the only truth he knows is what the worldwide television network and its deep financial interests dictate. Do lab rats know they are forever imprisoned?"
+    },
+    {
+      "id": "oHEeMczElz4",
+      "title": "The Game",
+      "year": 1997,
+      "genre": "Drama, Mystery, Thriller",
+      "rating": 7.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGUzNzQwNmMtNzI3Mi00ZDIwLWJlM2ItMTA5N2Q2ZDMxMjJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "description": "Nicholas Van Orton (Michael Douglas) lives a calculated, reclusive life haunted by his father's suicide. For his forty-eighth birthday, his erratic brother, Conrad Van Orton (Sean Penn), gifts him a mysterious voucher for Consumer Recreation Services (CRS). Following an intense psychological evaluation, Nicholas finds his secure world methodically dismantled. His finances vanish, his mansion is vandalized, and assassins hunt him through San Francisco alongside Christine (Deborah Kara Unger), a waitress who is deeply entangled in the conspiracy. Trapped in a labyrinth of psychological warfare, Nicholas is stripped of control and driven to absolute paranoia. He ultimately confronts the orchestrators on a skyscraper rooftop, where a tragic miscalculation forces him to face his deepest, fatalistic trauma."
+    },
+    {
+      "id": "6dV8Z0S3-kY",
+      "title": "Prisoners",
+      "year": 2013,
+      "genre": "Crime, Drama, Mystery",
+      "rating": 8.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTg0NTIzMjQ1NV5BMl5BanBnXkFtZTcwNDc3MzM5OQ@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "description": "How far would you go to protect your family? Keller Dover is facing every parent's a lot of people worst nightmare. His six-year-old daughter, Anna, is missing, together with her young friend, Joy, and as minutes turn to hours, panic sets in. The only lead is a dilapidated RV that had earlier been parked on their street. Heading the investigation, Detective Loki arrests its driver, Alex Jones, but a lack of evidence forces his release. As the police pursue multiple leads and pressure mounts, knowing his child's life is at stake the frantic Dover decides he has no choice but to take matters into his own hands. But just how far will this desperate father go to protect his family?"
+    },
+    {
+      "id": "fUIOJ9kpjsY",
+      "title": "Nightcrawler",
+      "year": 2014,
+      "genre": "Crime, Drama, Thriller",
+      "rating": 7.8,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjMwMmI5MWQtOTU4OS00OTAyLTg0OTYtNmQ5YzExZTQ3ZWJhXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+      "description": "NIGHTCRAWLER is a thriller set in the nocturnal underbelly of contemporary Los Angeles. Jake Gyllenhaal stars as Lou Bloom, a driven young man desperate for work who discovers the high-speed world of L.A. crime journalism. Finding a group of freelance camera crews who film crashes, fires, murder and other mayhem, Lou muscles into the cut-throat, dangerous realm of nightcrawling - where each police siren wail equals a possible windfall and victims are converted into dollars and cents. Aided by Rene Russo as Nina, a veteran of the blood-sport that is local TV news, Lou blurs the line between observer and participant to become the star of his own story."
+    },
+    {
+      "id": "N_Gl9UWefd0",
+      "title": "The Machinist",
+      "year": 2004,
+      "genre": "Drama, Thriller",
+      "rating": 7.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2I1MmUxYmMtZjk3OC00N2MwLWI2YjAtNGQxODA1Y2I3YTI4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "Trevor Reznik is a machinist in a factory. An extreme case of insomnia has led to him not sleeping in a year, and his body withering away to almost nothing. He has an obsessive compulsion to write himself reminder notes and keep track of his dwindling weight, both scribbled on yellow stickies in his apartment. The only person he lets into his life in an emotional sense is Stevie, a prostitute, although he has an infatuation with Maria, a single mother waitress working in an airport diner. His co-workers don't associate with and mistrust him because of not knowing what is going on in his life that has led to his emaciated physical appearance. A workplace incident further alienates him with his coworkers, and in conjunction with some unfamiliar pieces of paper he finds in his apartment, Trevor believes that someone or some people - probably one or some of his coworkers - are out to get him, using a phantom employee named Ivan as their front. As Trevor goes on a search for evidence as to Ivan's schemes and whereabouts, Trevor may come to a true understanding of what has caused his insomnia."
+    },
+    {
+      "id": "-nS-xrUACOE",
+      "title": "Gone Girl",
+      "year": 2014,
+      "genre": "Drama, Mystery, Thriller",
+      "rating": 8.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTk0MDQ3MzAzOV5BMl5BanBnXkFtZTgwNzU1NzE3MjE@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "description": "On the occasion of his fifth wedding anniversary, Nick Dunne reports that his wife, Amy, has gone missing. Under pressure from the police and a growing media frenzy, Nick's portrait of a blissful union begins to crumble. Soon his lies, deceits and strange behavior have everyone asking the same dark question: Did Nick Dunne kill his wife?"
+    },
+    {
+      "id": "5J3QqTC_3Gg",
+      "title": "Memento",
+      "year": 2001,
+      "genre": "Mystery, Thriller",
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGQ3Y2Q4NjktN2E4Ny00Y2Q2LTliZDUtZTNiNjRhY2I0NGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "description": "Memento chronicles two separate stories of Leonard, an ex-insurance investigator who can no longer build new memories, as he attempts to find the murderer of his wife, which is the last thing he remembers. One story line moves forward in time while the other tells the story backwards revealing more each time."
+    },
+    {
+      "id": "-1IyeyDbito",
+      "title": "Coherence",
+      "year": 2014,
+      "genre": "Mystery, Sci-Fi, Thriller",
+      "rating": 7.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzQ3ODUzNDY2M15BMl5BanBnXkFtZTgwNzg0ODY2MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "On the night of an astronomical anomaly, eight friends at a dinner party experience a troubling chain of reality bending events."
+    },
+    {
+      "id": "raKpm9lTgXU",
+      "title": "Arrival",
+      "year": 2016,
+      "genre": "Drama, Mystery, Sci-Fi",
+      "rating": 7.9,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_QL75_UX380_CR0,16,380,562_.jpg",
+      "description": "Linguistics professor Louise Banks leads an elite team of investigators when gigantic spaceships touchdown in 12 locations around the world. As nations teeter on the verge of global war, Banks and her crew must race against time to find a way to communicate with the extraterrestrial visitors. Hoping to unravel the mystery, she takes a chance that could threaten her life and quite possibly all of mankind."
+    },
+    {
+      "id": "nOzfz88LQbU",
+      "title": "Source Code",
+      "year": 2011,
+      "genre": "Action, Drama, Mystery",
+      "rating": 7.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTY0MTc3MzMzNV5BMl5BanBnXkFtZTcwNDE4MjE0NA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "Army Captain Colter Stevens finds himself working on a special program where his consciousness can be inserted into another human being. The only catch is can only be there for 8 minutes at any given time. That morning, a bomb exploded on a commuter train just outside Chicago. He occupies the body of teacher going to work on that train and is confused as to what he is doing or why he is there as his last memory is of flying his helicopter on a combat mission in Afghanistan. Those in charge of the program explain to him that there is a bomb on the train, and that he must locate it. More importantly, he must identify the bomber as another bombing is expected later that day. He is also told however that he cannot change the past and can only gather information. As he develops a liking for his traveling companion Christina, he sets out to test that theory."
+    },
+    {
+      "id": "bCv9XKr9vpM",
+      "title": "Predestination",
+      "year": 2015,
+      "genre": "Action, Drama, Sci-Fi",
+      "rating": 7.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2VhODM5OTUtZDJhMi00MTc5LThjNjYtZWY1M2NlNWU0N2NjXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "description": "PREDESTINATION chronicles the life of a Temporal Agent sent on an intricate series of time-travel journeys designed to ensure the continuation of his law enforcement career for all eternity. Now, on his final assignment, the Agent must pursue the one criminal that has eluded him throughout time."
+    },
+    {
+      "id": "-R906ZSeTqM",
+      "title": "The Butterfly Effect",
+      "year": 2004,
+      "genre": "Drama, Sci-Fi, Thriller",
+      "rating": 7.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDk0ZDJiODEtNWM2ZC00OWYxLWExN2YtNTFlNjI4NTVmZmZmXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+      "description": "As a child, Evan Treborn was afflicted with blackouts where he would be in one place one minute and then another the next, remembering absolutely nothing in-between. Now all grown up and in college, he decides to read from an old journal he wrote to remember stuff that might have happened in the in-between, and suddenly finds himself back at a certain point in his life. He realizes that those blackouts he had were actually empty spaces of time he had to fill up later in life. Attempting to use this ability to undo unpleasant past events, Evan starts to find that every time he goes back and tries to fix things, he ends up making everything worse. How can he prevent more tragedies from happening and save the one girl he ever loved, Kayleigh (Amy Smart)?"
+    },
+    {
+      "id": "A6N_MiL5OpQ",
+      "title": "Donnie Darko",
+      "year": 2001,
+      "genre": "Drama, Mystery, Sci-Fi",
+      "rating": 8,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMWE3NTYzZmEtM2U5MS00MDZhLTk2ZTQtZTgzNjg0ZGQ5ZjM0XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "description": "Donnie Darko doesn't get along too well with his family, his teachers, and his classmates; but he does manage to find a sympathetic friend in Gretchen, who agrees to date him. He has a compassionate psychiatrist, who discovers hypnosis is the means to unlock hidden secrets. His other companion may not be a true ally. Donnie has a friend named Frank, a large bunny which only Donnie can see. When an engine falls off a plane and destroys his bedroom, Donnie is not there. Both the event, and Donnie's escape, seem to have been caused by supernatural events."
+    },
+    {
+      "id": "Mdvb0YjSUKs",
+      "title": "Edge of Tomorrow",
+      "year": 2014,
+      "genre": "Action, Adventure, Sci-Fi",
+      "rating": 7.9,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTc5OTk4MTM3M15BMl5BanBnXkFtZTgwODcxNjg3MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "An alien race has hit the Earth in an unrelenting assault, unbeatable by any military unit in the world. Major William Cage (Cruise) is an officer who has never seen a day of combat when he is unceremoniously dropped into what amounts to a suicide mission. Killed within minutes, Cage now finds himself inexplicably thrown into a time loop-forcing him to live out the same brutal combat over and over, fighting and dying again...and again. But with each battle, Cage becomes able to engage the adversaries with increasing skill, alongside Special Forces warrior Rita Vrataski (Blunt). And, as Cage and Vrataski take the fight to the aliens, each repeated encounter gets them one step closer to defeating the enemy!"
+    },
+    {
+      "id": "bThgB00q5fo",
+      "title": "The Invisible Guest",
+      "year": 2017,
+      "genre": "Crime, Drama, Mystery",
+      "rating": 8,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzZmOTc5ZjctMzAyZC00YmM1LThmNWUtM2UxNzFjMDcyYjAzXkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+      "description": "Adrián Doria, a wealthy businessman named Man of the Year due to his high-tech company and his trade agreements with the Asian market, meets Virginia Goodman, a veteran lawyer expert in witness preparation and judicial declaration, recommended by Adrián's lawyer Felix Leiva in order to create a credible defense. Arrested by the police in a mountain hotel room with the corpse of his lover at his side, photographer Laura Vidal, Adrián talks Virginia about the crime and his relationship with Laura, revealing that both suffered a car crash where a man called Daniel Garrido died, and how Laura manipulated Adrián to avoid the jail by Daniel's death. At the same time that Félix is looking for a clue that it could change the course of the events, Virginia and Adrián keep talking about the case but her, unconvinced of the Adrián's testimony, forces him to clear the dark points of his history, in a puzzle where the truth and the lie are easily exchangeable."
+    },
+    {
+      "id": "MNXGvtXeKNE",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "genre": "Drama",
+      "rating": 9.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "description": "Chronicles the experiences of a formerly successful banker as a prisoner in the gloomy jailhouse of Shawshank after being found guilty of a crime he did not commit. The film portrays the man's unique way of dealing with his new, torturous life; along the way he befriends a number of fellow prisoners, most notably a wise long-term inmate named Red."
+    },
+    {
+      "id": "qoALVGBX1x8",
+      "title": "The Avengers",
+      "year": 2012,
+      "genre": "Action, Sci-Fi",
+      "rating": 8,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "Loki, the adopted brother of Thor, teams-up with the Chitauri Army and uses the Tesseract's power to travel from Asgard to Midgard to plot the invasion of Earth and become a king. The director of the agency S.H.I.E.L.D., Nick Fury, sets in motion project Avengers, joining Tony Stark a.k.a. the Iron Man; Steve Rogers, a.k.a. Captain America; Bruce Banner, a.k.a. The Hulk; Thor; Natasha Romanoff, a.k.a. Black Widow; and Clint Barton, a.k.a. Hawkeye, to save the world from the powerful Loki and the alien invasion."
+    },
+    {
+      "id": "sof57ApbWy8",
+      "title": "Avengers: Age of Ultron",
+      "year": 2015,
+      "genre": "Action, Adventure, Sci-Fi",
+      "rating": 7.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BODBhYTg1NGQtNGVmNS00ZTdiLThjYTYtZDFkNzRiNTZmNDZjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "Tony Stark creates the Ultron Program to protect the world, but when the peacekeeping program becomes hostile, The Avengers go into action to try and defeat a virtually impossible enemy together. Earth's mightiest heroes must come together once again to protect the world from global extinction."
+    },
+    {
+      "id": "FJXbnr3lN7w",
+      "title": "Avengers: Infinity War",
+      "year": 2018,
+      "genre": "Action, Adventure, Sci-Fi",
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment, the fate of Earth and existence has never been more uncertain."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

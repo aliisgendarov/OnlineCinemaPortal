@@ -1,15 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Online Cinema Portal</title>
     <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
 
+    <!-- Top Bar -->
+
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="index.html" class="logo">CinemaHub</a>
+
+            <form id="search-form" class="search-form" novalidate>
+                <div class="search-box">
+                    <input type="search" id="search-input" name="query" placeholder="Enter movie name" autocomplete="off" aria-label="Search movies" />
+                    <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
+                </div>
+                <button type="submit" class="primary-btn">Search</button>
+            </form>
+
+            <button type="button" id="favorites-btn" class="favorites-btn">
+                <span class="heart">♥</span>
+                My Favorites
+                <span id="favorites-count" class="badge">0</span>
+            </button>
+
+            <p id="search-hint" class="search-hint" hidden>Please enter at least 3 characters</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Poster Slider -->
+
+        <section class="featured">
+            <div class="section-head">
+                <h1 class="section-title">Featured movies</h1>
+
+                <!-- Genre Filter -->
+                <div class="filter-box" id="filter-box">
+                    <button type="button" id="filter-btn" class="filter-btn">
+                        ☰ Filter<span id="filter-label"></span>
+                    </button>
+
+                    <div id="filter-panel" class="filter-panel" hidden>
+                        <ul id="genre-list" class="genre-list"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status loading" id="loading-state" hidden>
+                <div class="spinner"></div>
+                <p>Loading movies...</p>
+            </div>
+
+            <div class="status error" id="error-state" hidden>
+                <p id="error-message">Something went wrong. Please try again.</p>
+                <button type="button" id="retry-btn" class="primary-btn">Try again</button>
+            </div>
+
+            <div class="status empty" id="empty-state" hidden>
+                <p>No movies found</p>
+            </div>
+
+            <div class="slider" id="slider">
+                <button type="button" id="prev-btn" class="slider-btn prev" aria-label="Previous">‹</button>
+
+                <div class="slider-track" id="slider-track"></div>
+
+                <button type="button" id="next-btn" class="slider-btn next" aria-label="Next">›</button>
+            </div>
+            
+            <div class="grid-wrap">
+                <div class="movies-grid" id="movies-grid" hidden></div>
+            </div>
+
+            <nav class="pagination" id="pagination" aria-label="Pages" hidden></nav>
+
+            <div class="more-actions" id="more-actions" hidden>
+                <button type="button" id="show-more-btn" class="primary-btn">Show more</button>
+                <button type="button" id="back-slider-btn" class="primary-btn" hidden>Back to slider</button>
+            </div>
+        </section>
+
+    </main>
 
 
-    <script src="./index.js"></script>
+    <!-- Movie Detail Dialog -->
+
+    <dialog id="movie-dialog">
+        <button type="button" class="close-btn" data-close aria-label="Close">✕</button>
+
+        <div class="detail">
+            <img class="detail-poster" id="detail-poster" src="" alt="">
+
+            <div class="detail-info">
+                <h2 id="detail-title"></h2>
+
+                <dl class="detail-list">
+                    <div>
+                        <dt>Year</dt>
+                        <dd id="detail-year"></dd>
+                    </div>
+                    <div>
+                        <dt>Genre</dt>
+                        <dd id="detail-genre"></dd>
+                    </div>
+                    <div>
+                        <dt>Rating</dt>
+                        <dd id="detail-rating" class="rating"></dd>
+                    </div>
+                </dl>
+
+                <div class="dialog-actions">
+                    <button type="button" id="back-btn" hidden>← Back to favorites</button>
+                    <button type="button" id="detail-favorite-btn" class="primary-btn">
+                        ♡ Add to favorites
+                    </button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Favorites Dialog -->
+
+    <dialog id="favorites-dialog">
+        <button type="button" class="close-btn" data-close aria-label="Close">✕</button>
+
+        <h2 class="dialog-title">My Favorites</h2>
+
+        <ol id="favorites-list" class="favorites-list"></ol>
+    </dialog>
+
+    <!-- Movie Card Template -->
+
+    <template id="movie-template">
+        <article class="movie-card" draggable="true">
+            <img class="movie-poster" src="" alt="" loading="lazy" draggable="false">
+
+            <button type="button" class="favorite-btn" aria-label="Add to favorites">♡</button>
+
+            <div class="movie-caption">
+                <h3 class="movie-title"></h3>
+            </div>
+        </article>
+    </template>
+
+    <!-- Favorite List Item Template -->
+
+    <template id="favorite-template">
+        <li class="favorite-item">
+            <img class="favorite-poster" src="" alt="">
+
+            <div class="favorite-info">
+                <h3 class="favorite-title"></h3>
+
+                <p class="favorite-meta">
+                    <span class="favorite-year"></span>
+                    <span class="favorite-genre"></span>
+                    <span class="favorite-rating rating"></span>
+                </p>
+            </div>
+        </li>
+    </template>
+
+    <!-- Toast -->
+    <div id="toast" popover="manual" role="status"></div>
+
+    <script src="./index.js" type="module"></script>
 </body>
+
 </html>
