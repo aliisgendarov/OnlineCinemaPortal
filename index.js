@@ -148,9 +148,11 @@ const isFavorite = (movie) => favorites.some((fav) => fav.id === movie.id);
 function toggleFavorite(movie) {
     if (isFavorite(movie)) {
         favorites = favorites.filter((fav) => fav.id !== movie.id);
+        showToast(`"${movie.title}" removed from favorites`, "info");
     }
     else {
         favorites.push(movie);
+        showToast(`"${movie.title}" added to favorites`);
     }
 
     saveFavorites();
