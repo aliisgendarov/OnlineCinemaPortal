@@ -874,3 +874,8 @@ dialog {
     border-color: var(--primary);
     font-weight: 600;
 }
+
+.detail-description {
+    color: var(--muted);
+    line-height: 1.6;
+}

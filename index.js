@@ -1,4 +1,5 @@
 const API_KEY = "YOUR_API_KEY";
+
 const SERVER_URL = "http://localhost:3000/Films";
 const FAVORITES_KEY = "cinema_favorites";
 const SLIDE_INTERVAL = 2000;
@@ -114,6 +115,8 @@ const favoriteTemplate = document.querySelector("#favorite-template");
 
 // Toast
 const toast = document.querySelector("#toast");
+
+const detailDescription = document.querySelector("#detail-description");
 
 // ===================== State =====================
 let catalog = []; // json serverimizdeki filmler
@@ -357,6 +360,7 @@ function openDetail(movie) {
     detailYear.textContent = movie.year || "N/A";
     detailGenre.textContent = movie.genre || "N/A";
     detailRating.textContent = movie.ratingText;
+    detailDescription.textContent = movie.description || "No description available.";
 
     updateDetailFavoriteButton();
 
